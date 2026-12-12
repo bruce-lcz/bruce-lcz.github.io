@@ -29,7 +29,14 @@ export const Education = () => {
                         <div className="flex items-start gap-4">
                             {education.logo ? (
                                 <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-gray-200 bg-white p-2">
-                                    <img src={education.logo} alt={education.school} loading="lazy" className="h-full w-full object-contain" />
+                                    <img
+                                        src={education.logo}
+                                        alt={education.school}
+                                        width={48}
+                                        height={48}
+                                        loading="lazy"
+                                        className="h-full w-full object-contain"
+                                    />
                                 </div>
                             ) : (
                                 <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-primary-50 text-primary">

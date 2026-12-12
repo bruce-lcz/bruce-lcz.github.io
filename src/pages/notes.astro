@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const notes = [
+  {
+    href: 'https://brucelcz.com/cs329z-reader/',
+    titleEn: 'CS 329Z Course Reader',
+    titleZh: 'CS 329Z 課程共筆閱讀器',
+    descriptionEn: 'Course notes on designing and evaluating AI agents, with lectures on memory, multi-agent coordination, and examples from coding agents.',
+    descriptionZh: '從課程共筆了解如何設計與評估 AI Agent，內容涵蓋記憶架構、多 Agent 協作與程式開發案例。',
+  },
+  {
+    href: 'https://brucelcz.com/harness-note/',
+    titleEn: 'Harness Note',
+    titleZh: 'Harness Note',
+    descriptionEn: 'A practical comparison of project instructions, tool connections, and permission settings in Codex, Claude Code, and OpenCode.',
+    descriptionZh: '整理 Codex、Claude Code 和 OpenCode 的專案規則、工具串接與權限設定，方便比較各平台的做法。',
+  },
+];
+---
+
+<BaseLayout
+  title="Notes — Bruce Cheng"
+  description="Bruce Cheng’s notes on AI agent engineering and the tools used to build with coding agents."
+>
+  <div class="mx-auto max-w-5xl px-6 py-12 md:py-20">
+    <header class="mb-10">
+      <h1>
+        <span lang="en">Notes</span>
+        <span lang="zh-TW">筆記</span>
+      </h1>
+      <p class="mt-4 max-w-2xl text-gray-600 leading-7">
+        <span lang="en">I keep notes on what I learn from studying and building AI agents so I can apply it in future projects.</span>
+        <span lang="zh-TW">我把學習和實作 AI Agent 時累積的方法與心得記下來，留給下一個專案參考。</span>
+      </p>
+    </header>
+
+    <ul class="border-b border-gray-200">
+      {notes.map((note) => (
+        <li class="border-t border-gray-200 py-5 sm:py-7">
+          <h2 class="text-2xl sm:text-3xl">
+            <a href={note.href} class="note-link inline-flex min-h-11 items-center gap-3">
+              <span>
+                <span lang="en">{note.titleEn}</span>
+                <span lang="zh-TW">{note.titleZh}</span>
+              </span>
+              <span class="text-sm text-primary" aria-hidden="true">→</span>
+            </a>
+          </h2>
+          <p class="mt-1 max-w-2xl text-gray-600 leading-7">
+            <span lang="en">{note.descriptionEn}</span>
+            <span lang="zh-TW">{note.descriptionZh}</span>
+          </p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>
+
+<style>
+  :global(html[lang="en"]) [lang="zh-TW"],
+  :global(html[lang="zh-TW"]) [lang="en"] {
+    display: none;
+  }
+
+  .note-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+</style>

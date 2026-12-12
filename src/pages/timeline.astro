@@ -94,10 +94,9 @@ function getProjectPeriodZh(period: string) {
     <section class="mt-14 md:mt-20" aria-labelledby="career-heading">
       <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">01</p>
           <h2 class="mt-2 text-2xl font-semibold tracking-tight text-gray-900" id="career-heading">
             <span class="tl-en">Career Changelog</span>
-            <span class="tl-zh hidden">職涯更版紀錄</span>
+            <span class="tl-zh hidden">職涯歷程</span>
           </h2>
         </div>
         <p class="max-w-md text-sm leading-6 text-gray-500">
@@ -115,7 +114,7 @@ function getProjectPeriodZh(period: string) {
                 <div>
                   <div class="flex flex-wrap items-center gap-2.5">
                     <span class="inline-flex items-center rounded-full border border-primary/20 bg-primary-50 px-2.5 py-0.5 font-mono text-xs font-semibold text-primary">
-                      {entry.dataEn.version} · {entry.dataEn.releaseTag}
+                      {entry.dataEn.version} · <span class="tl-en">{entry.dataEn.releaseTag}</span><span class="tl-zh hidden">{entry.dataZh.releaseTag === 'Latest' ? '最新' : entry.dataZh.releaseTag === 'Initial Release' ? '起點' : entry.dataZh.releaseTag}</span>
                     </span>
                     <p class="text-xs font-mono font-medium tracking-wide text-primary">
                       <span class="tl-en">{entry.dataEn.period}</span>
@@ -134,7 +133,7 @@ function getProjectPeriodZh(period: string) {
                 <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
                   {entry.dataEn.type === 'current' && <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>}
                   <span class="tl-en">{entry.dataEn.type === 'current' ? 'Active in Production' : 'Past Role'}</span>
-                  <span class="tl-zh hidden">{entry.dataEn.type === 'current' ? '穩定運行中' : '過往職務'}</span>
+                  <span class="tl-zh hidden">{entry.dataEn.type === 'current' ? '現職' : '過往職務'}</span>
                 </span>
               </div>
 
@@ -163,8 +162,8 @@ function getProjectPeriodZh(period: string) {
                   <span class="h-px flex-1 bg-gray-100" aria-hidden="true"></span>
                 </div>
                 {[
-                  { className: 'tl-en mt-3 space-y-2.5', items: entry.dataEn.changelog },
-                  { className: 'tl-zh hidden mt-3 space-y-2.5', items: entry.dataZh.changelog },
+                  { className: 'tl-en mt-3 space-y-2.5', items: entry.dataEn.changelog, isZh: false },
+                  { className: 'tl-zh hidden mt-3 space-y-2.5', items: entry.dataZh.changelog, isZh: true },
                 ].map((group) => (
                   <ul class={group.className}>
                     {group.items.map((item) => {
@@ -172,7 +171,7 @@ function getProjectPeriodZh(period: string) {
                       return (
                         <li class="flex items-start gap-2.5 text-sm leading-6 text-gray-700">
                           <span class={`mt-0.5 inline-flex shrink-0 items-center rounded-md border px-2 py-0.5 font-mono text-[0.68rem] font-semibold uppercase tracking-wide ${meta.className}`}>
-                            {meta.label}
+                            {group.isZh ? { new: '新增', improved: '改善', impact: '成果' }[item.tag] : meta.label}
                           </span>
                           <span>{item.text}</span>
                         </li>
@@ -187,7 +186,7 @@ function getProjectPeriodZh(period: string) {
                   <div class="flex items-center gap-3">
                     <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gray-900">
                       <span class="tl-en">Ongoing platform</span>
-                      <span class="tl-zh hidden">持續建設中的平台</span>
+                      <span class="tl-zh hidden">持續開發的平台</span>
                     </h4>
                     <span class="h-px flex-1 bg-gray-100" aria-hidden="true"></span>
                   </div>
@@ -265,7 +264,6 @@ function getProjectPeriodZh(period: string) {
       <section class="mt-16 md:mt-20" aria-labelledby="side-projects-heading">
         <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600">02</p>
             <h2 class="mt-2 text-2xl font-semibold tracking-tight text-gray-900" id="side-projects-heading">
               <span class="tl-en">Side projects</span>
               <span class="tl-zh hidden">個人專案</span>

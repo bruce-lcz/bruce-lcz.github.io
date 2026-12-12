@@ -25,6 +25,7 @@
           <a href="/uses" class="inline-flex min-h-11 items-center text-sm text-gray-600 transition-colors hover:text-primary md:min-h-8" id="footer-link-uses">Tech Stack</a>
           <a href="/projects" class="inline-flex min-h-11 items-center text-sm text-gray-600 transition-colors hover:text-primary md:min-h-8" id="footer-link-projects">Projects</a>
           <a href="/timeline" class="inline-flex min-h-11 items-center text-sm text-gray-600 transition-colors hover:text-primary md:min-h-8" id="footer-link-timeline">Timeline</a>
+          <a href="/notes/" class="inline-flex min-h-11 items-center text-sm text-gray-600 transition-colors hover:text-primary md:min-h-8" id="footer-link-notes">Notes</a>
         </nav>
       </div>
 
@@ -82,6 +83,7 @@
     const linkUses = document.getElementById('footer-link-uses');
     const linkProjects = document.getElementById('footer-link-projects');
     const linkTimeline = document.getElementById('footer-link-timeline');
+    const linkNotes = document.getElementById('footer-link-notes');
     const copyright = document.getElementById('footer-copyright');
 
     if (tagline) tagline.textContent = isZh
@@ -94,6 +96,7 @@
     if (linkUses) linkUses.textContent = isZh ? '技術與工具' : 'Tech Stack';
     if (linkProjects) linkProjects.textContent = isZh ? '專案' : 'Projects';
     if (linkTimeline) linkTimeline.textContent = isZh ? '時間軸' : 'Timeline';
+    if (linkNotes) linkNotes.textContent = isZh ? '筆記' : 'Notes';
     if (copyright) copyright.textContent = isZh
       ? `© ${new Date().getFullYear()} Bruce Cheng. 用心設計、開發。`
       : `© ${new Date().getFullYear()} Bruce Cheng. Designed and built with care.`;
