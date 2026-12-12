@@ -7,7 +7,7 @@ import { ProjectThumbnailVisual } from '../../components/ProjectThumbnailVisual'
 const companyFilterLabels: Record<string, { en: string; zh: string }> = {
   pixart: { en: 'PixArt', zh: 'PixArt' },
   auo: { en: 'AUO', zh: 'AUO' },
-  sinica: { en: 'Intern', zh: '實習' },
+  sinica: { en: 'Academia Sinica', zh: '中央研究院' },
 };
 ---
 
@@ -59,6 +59,8 @@ const companyFilterLabels: Record<string, { en: string; zh: string }> = {
               <img
                 src={project.heroImage}
                 alt=""
+                width={960}
+                height={518}
                 loading="lazy"
                 class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
@@ -78,7 +80,7 @@ const companyFilterLabels: Record<string, { en: string; zh: string }> = {
                 <span class="proj-title-en">{project.translations.en.company || 'Personal'}</span>
                 <span class="proj-title-zh hidden">{project.translations.zh.company || '個人專案'}</span>
               </span>
-              <span class="shrink-0 font-mono text-xs text-gray-600">{project.period}</span>
+              <span class="shrink-0 font-mono text-xs text-gray-600"><span class="proj-title-en">{project.period}</span><span class="proj-title-zh hidden">{project.period.replace(/Present/g, '至今')}</span></span>
             </div>
 
             <h3 class="mb-3 break-words text-xl font-semibold leading-tight tracking-tight text-gray-900 transition-colors group-hover:text-primary">
@@ -112,26 +114,49 @@ const companyFilterLabels: Record<string, { en: string; zh: string }> = {
 <script>
   // --- Category filtering ---
   const allCards = document.querySelectorAll('.project-card');
+  const categoryTabs = Array.from(document.querySelectorAll<HTMLButtonElement>('.project-cat-tab'));
+  let activeCompany = 'all';
 
-  document.querySelectorAll('.project-cat-tab').forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const company = (tab as HTMLElement).dataset.company || 'all';
+  function setProjectCompany(requestedCompany: string, updateUrl: boolean) {
+    const selectedTab = categoryTabs.find((tab) => tab.dataset.company === requestedCompany);
+    const company = selectedTab?.dataset.company ?? 'all';
 
-      // Update UI
-      document.querySelectorAll('.project-cat-tab').forEach((t) => {
-        const isActive = (t as HTMLElement).dataset.company === company;
-        t.setAttribute('aria-pressed', String(isActive));
-        t.className = isActive
-          ? 'project-cat-tab rounded-full border border-primary/20 bg-primary/8 px-4 py-2 text-sm font-medium text-primary transition-all'
-          : 'project-cat-tab rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-600 transition-all hover:border-gray-300 hover:text-gray-900';
-      });
-
-      // Filter cards
-      allCards.forEach((card) => {
-        const cardCompany = (card as HTMLElement).dataset.company;
-        (card as HTMLElement).style.display = company === 'all' || cardCompany === company ? '' : 'none';
-      });
+    categoryTabs.forEach((tab) => {
+      const isActive = tab.dataset.company === company;
+      tab.setAttribute('aria-pressed', String(isActive));
+      tab.className = isActive
+        ? 'project-cat-tab min-h-11 border-b-2 px-4 py-2 text-sm font-medium text-primary transition-colors'
+        : 'project-cat-tab min-h-11 border-b-2 border-transparent px-4 py-2 text-sm font-medium text-gray-600 transition-colors hover:border-gray-300 hover:text-gray-900';
     });
+
+    allCards.forEach((card) => {
+      const cardCompany = (card as HTMLElement).dataset.company;
+      const matches = cardCompany === company || (company === 'sinica' && cardCompany === 'academia-sinica');
+      (card as HTMLElement).style.display = company === 'all' || matches ? '' : 'none';
+    });
+
+    if (updateUrl && activeCompany !== company) {
+      const url = new URL(window.location.href);
+      if (company === 'all') {
+        url.searchParams.delete('company');
+      } else {
+        url.searchParams.set('company', company);
+      }
+      window.history.pushState(null, '', url);
+    }
+
+    activeCompany = company;
+  }
+
+  categoryTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      setProjectCompany(tab.dataset.company ?? 'all', true);
+    });
+  });
+
+  setProjectCompany(new URLSearchParams(window.location.search).get('company') ?? 'all', false);
+  window.addEventListener('popstate', () => {
+    setProjectCompany(new URLSearchParams(window.location.search).get('company') ?? 'all', false);
   });
 
   // --- Language sync ---

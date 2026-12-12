@@ -67,10 +67,11 @@ const workflow = WORKFLOW_DEFINITIONS[project.id];
           <span class="proj-en">{project.translations.en.role}</span>
           <span class="proj-zh hidden">{project.translations.zh.role}</span>
         </span>
-        <span class="rounded-full border border-gray-200 bg-gray-50 px-3 py-1.5 font-mono text-gray-700">{project.period}</span>
+        <span class="rounded-full border border-gray-200 bg-gray-50 px-3 py-1.5 font-mono text-gray-700"><span class="proj-en">{project.period}</span><span class="proj-zh hidden">{project.period.replace(/Present/g, '至今')}</span></span>
         {companyTag && (
           <span class="rounded-full border border-gray-200 bg-gray-50 px-3 py-1.5 font-medium text-gray-700">
-            {companyTag}
+            <span class="proj-en">{companyTag}</span>
+            <span class="proj-zh hidden">{project.translations.zh.company || companyTag}</span>
           </span>
         )}
       </div>
@@ -84,7 +85,7 @@ const workflow = WORKFLOW_DEFINITIONS[project.id];
             <WorkflowDiagram workflow={workflow} label={project.translations.en.title} labelZh={project.translations.zh.title} />
           ) : project.heroImage ? (
             <div class="overflow-hidden rounded-[28px] border border-gray-200/90 bg-slate-50 shadow-sm">
-              <img src={project.heroImage} alt={`${project.translations.en.title} workflow overview`} loading="lazy" class="block h-auto w-full max-w-full object-contain" decoding="async" />
+              <img src={project.heroImage} alt={`${project.translations.en.title} workflow overview`} width={1600} height={900} loading="lazy" class="block h-auto w-full max-w-full object-contain" decoding="async" />
             </div>
           ) : null}
         </div>

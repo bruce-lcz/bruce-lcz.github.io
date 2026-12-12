@@ -1539,7 +1539,7 @@ const UNIFIED_PROJECTS_MAP: UnifiedProject[] = [
                 afterSummary: '建立跨廠分析與優化流程，把製程差異轉成工程團隊能理解並採取行動的建議。',
                 context: [
                     '不同工廠在生產相似產品時出現明顯良率差異。',
-                    '真正的需求不是多一個模型分數，而是能被營運化的改善建議。',
+                    '需要的是現場團隊能採用的改善建議，讓模型結果發揮實際作用。',
                 ],
                 constraint: [
                     '跨廠資料語意不一致，必須先做標準化。',
@@ -1642,7 +1642,7 @@ const UNIFIED_PROJECTS_MAP: UnifiedProject[] = [
                 title: '私人 AI 健身教練',
                 role: '開發者／設計者',
                 company: '個人專案',
-                shortDescription: '把健身紀錄 App 的使用摩擦轉成更適合日常追蹤的個人產品，並保留資料自主權與適度 AI 支援。',
+                shortDescription: '改善健身紀錄 App 的操作不便，讓日常追蹤更順手，同時保留資料自主權與適度的 AI 支援。',
                 description: '雖然是個人專案，但仍然反映了流程與產品設計的思考。',
                 keyFeatures: [
                     '以個人資料主控為核心的訓練紀錄與建議流程',
@@ -1653,7 +1653,7 @@ const UNIFIED_PROJECTS_MAP: UnifiedProject[] = [
                     '多數健身 App 太雜、太廣告導向，或對個人資料控制不友善。',
                     '產品必須夠輕、夠順，才會真的每天打開。',
                 ],
-                summary: '把健身紀錄 App 的使用摩擦轉成更適合日常追蹤的個人產品，並保留資料自主權與適度 AI 支援。',
+                summary: '改善健身紀錄 App 的操作不便，讓日常追蹤更順手，同時保留資料自主權與適度的 AI 支援。',
                 beforeSummary: '現有健身 App 常常太通用、太擁擠，也不太符合資料控制與日常紀錄節奏的需求。',
                 afterSummary: '建立私人訓練流程，結合客製紀錄方式、輕量 AI 支援與適合長期使用的介面。',
                 context: [

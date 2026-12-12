@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { UNIFIED_PROJECTS } from '../data/projects';
 
-const staticPaths = ['', 'resume/', 'uses/', 'projects/', 'timeline/'];
+const staticPaths = ['', 'resume/', 'uses/', 'projects/', 'timeline/', 'notes/'];
 
 function escapeXml(value: string) {
   return value

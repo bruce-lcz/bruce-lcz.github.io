@@ -30,7 +30,7 @@ export const configZh: Config = {
             companyMeta: {
                 ...COMPANIES.pixart,
                 description: '專注於 CMOS 影像感測器與相關 IC 設計的全球無晶圓半導體公司。',
-                industry: 'Semiconductor / IC Design',
+                industry: '半導體／IC 設計',
             },
             role: '資訊工程師（生成式 AI／LLM 專案）',
             period: '2025 年 8 月－至今',
@@ -89,7 +89,7 @@ export const configZh: Config = {
             companyMeta: {
                 ...COMPANIES.auo,
                 description: '擁有複雜營運流程的全球顯示科技與智慧製造公司。',
-                industry: 'Manufacturing / Display Technology',
+                industry: '製造／顯示科技',
             },
             role: 'AI 工程師／專案負責人',
             period: '2021 年 8 月－2025 年 8 月',
@@ -136,7 +136,7 @@ export const configZh: Config = {
             companyMeta: {
                 ...COMPANIES.sinica,
                 description: '臺灣重要的國家級學術研究機構。',
-                industry: 'Academic Research',
+                industry: '學術研究',
             },
             role: '研究實習生',
             period: '2019 年 2 月－2019 年 7 月',
