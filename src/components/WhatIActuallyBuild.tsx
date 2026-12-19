@@ -3,46 +3,46 @@ import { useLanguage } from '../context/LanguageContext';
 const methods = {
     zh: [
         {
-            title: '先處理資料與權限邊界',
-            description: '從實際工作流程找出敏感資料、唯讀範圍與需要人工確認的步驟。',
-            tools: '依角色控管權限 · 人工複核',
+            title: '釐清需求，再選工具',
+            description: '我會先看同事怎麼完成工作。重複的檔案轉換可以寫成 Skill，需要比對文件的法務團隊則適合用獨立介面。',
+            tools: '需求分析 · 工具選擇',
         },
         {
-            title: '依任務選擇模型與工具',
-            description: '組合地端 vLLM、OCR、ASR、VLM、RAG 或受控 SQL，解決特定任務。',
-            tools: 'vLLM · OCR · RAG · VLM · SQL',
+            title: '先確認誰能看到哪些資料',
+            description: '合約留在公司內網處理。主管查詢工時前，系統會依權限建立個別資料快照。',
+            tools: '地端部署 · 權限控管',
         },
         {
-            title: '把系統整合進日常工作',
-            description: '整合 FastAPI 服務與舊格式資料，為團隊提供可持續使用的介面。',
-            tools: 'Python · FastAPI · 內部應用',
+            title: '讓工具配合既有流程',
+            description: '研發工程師可以直接在 OpenCode 裡檢查規格書，其他同事則能透過網頁完成相同的檢查。',
+            tools: 'MCP 整合 · 網頁應用',
         },
         {
-            title: '讓系統可檢查、可維護',
-            description: '量測推論效能、驗證輸出並保留來源，再依使用者回饋改善。',
-            tools: 'LLMOps · 輸出驗證 · 來源追溯',
+            title: '用試行結果決定下一步',
+            description: '我協助馬來西亞廠區試用 OpenCode。另一個會議轉錄專案則因技術術語辨識率不足，在試用後暫停開發。',
+            tools: '使用者回饋 · 成效評估',
         },
     ],
     en: [
         {
-            title: 'Start with data and access',
-            description: 'Map sensitive information, read-only boundaries, and the points where people stay in control.',
-            tools: 'Role-scoped access · Human review',
+            title: 'Choose the right tool',
+            description: 'I start by watching how people work. A Skill can automate file conversions, while contract reviewers need a dedicated comparison view.',
+            tools: 'Requirements · Tool selection',
         },
         {
-            title: 'Pick tools for the task',
-            description: 'Combine on-prem vLLM, OCR, ASR, VLM, RAG, or guarded SQL to meet a specific need.',
-            tools: 'vLLM · OCR · RAG · VLM · SQL',
+            title: 'Define access before development',
+            description: 'Contracts stay on the company network. For attendance queries, the system builds a separate data snapshot for each manager.',
+            tools: 'On-premises deployment · Access control',
         },
         {
-            title: 'Fit the system into the workflow',
-            description: 'Connect FastAPI services and legacy data to interfaces teams can use day to day.',
-            tools: 'Python · FastAPI · Internal applications',
+            title: 'Work with existing tools',
+            description: 'Engineers can review datasheets directly in OpenCode through MCP. Other teams can run the same checks in a browser.',
+            tools: 'MCP integration · Web apps',
         },
         {
-            title: 'Make the system verifiable',
-            description: 'Measure inference, validate outputs, preserve source references, and improve against real feedback.',
-            tools: 'LLMOps · Validation · Traceability',
+            title: 'Decide what to expand',
+            description: 'I helped the Malaysia site pilot OpenCode. In a separate trial, I paused work on meeting transcription when the model struggled with technical terms.',
+            tools: 'User feedback · Evaluation',
         },
     ],
 } as const;
@@ -56,12 +56,12 @@ export const WhatIActuallyBuild = () => {
         <section className="home-section work-method" id="what-i-build" aria-labelledby="method-title">
             <div className="section-heading method-heading">
                 <h2 className="home-section-title" id="method-title">
-                    {isZh ? '從真實工作流程開始。' : 'Start with the work itself.'}
+                    {isZh ? '我如何開發 AI 工具' : 'How I build AI tools'}
                 </h2>
                 <p>
                     {isZh
-                        ? '先弄清楚資料、權限和使用情境，再決定如何使用模型。'
-                        : 'Understand the data, access, and people involved before choosing a model.'}
+                        ? '從同事每天要做的事開始，找出最值得改善的步驟。'
+                        : 'I look for the steps that take the most effort in a team’s daily work.'}
                 </p>
             </div>
 

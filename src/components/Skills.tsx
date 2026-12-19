@@ -8,15 +8,15 @@ export const Skills = () => {
         <section className="mx-auto max-w-[90rem] scroll-mt-24 px-6 py-20" id="capability-map">
             <div className="mb-12 grid gap-5 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-end">
                 <div>
-                    <p className="editorial-kicker">{language === 'zh' ? '能力視角' : 'Capability View'}</p>
+                    <p className="editorial-kicker">{language === 'zh' ? '專業技能' : 'Skills'}</p>
                     <h2 className="mt-3 text-4xl font-semibold tracking-tight text-gray-900">
-                        {language === 'zh' ? '能力地圖' : 'Capability Map'}
+                        {language === 'zh' ? '技術與應用' : 'Technical expertise'}
                     </h2>
                 </div>
                 <p className="max-w-2xl text-base leading-7 text-gray-600">
                     {language === 'zh'
-                        ? '這裡不只是技能清單，而是呈現我如何把技術用在需求拆解、系統整合、產品開發與各領域的實際流程中。'
-                        : 'This is not a disconnected tag wall. It is a map of how I place technical choices inside requirement framing, system composition, product implementation, and domain workflows.'}
+                        ? '我用 Python 和 SQL 處理資料、開發服務，再依任務選用預測模型、LLM 或規則式工具。'
+                        : 'I use Python and SQL to build data pipelines and services, then choose forecasting models, LLMs or rule-based tools for each task.'}
                 </p>
             </div>
 

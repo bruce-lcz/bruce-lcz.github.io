@@ -487,13 +487,10 @@ body.site-page .skip-link:hover {
 }
 
 .work-description {
-  display: -webkit-box;
-  overflow: hidden;
+  display: block;
   color: var(--portfolio-soft);
   font-size: 13px;
   line-height: 1.6;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
 }
 
 .work-company {
@@ -755,19 +752,12 @@ body.site-page main :where(.backdrop-blur, [class*="backdrop-blur-"]) {
   grid-column: 1 / -1;
 }
 
-[data-site-path="/projects/"] .project-card :where(.line-clamp-2, .rounded-full) {
+[data-site-path="/projects/"] .project-card .rounded-full {
   border-radius: 0;
 }
 
 [data-site-path="/projects/"] .project-card :where([class*="bg-"]) {
   background-color: transparent;
-}
-
-[data-site-path="/projects/"] .project-card p.mb-6 {
-  display: -webkit-box;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
 }
 
 [data-site-path="/projects/"] .project-card .text-gray-900.transition-colors {

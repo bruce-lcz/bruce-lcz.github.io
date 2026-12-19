@@ -2,9 +2,9 @@ import { ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 const selectedProjectIds = [
-    'ds-grammar-chk',
-    'auo-yield',
-    'llm-usage-dashboard',
+    'pixart-genai-hub',
+    'workforce-insight-platform',
+    'auo-pm',
 ] as const;
 
 export const Projects = () => {
@@ -20,11 +20,11 @@ export const Projects = () => {
                 <div>
                     <p className="editorial-kicker">{isZh ? '精選作品' : 'Selected work'}</p>
                     <h2 className="home-section-title" id="selected-work-title">
-                        {isZh ? '讓技術解決實際工作的問題。' : 'Technology applied to real work.'}
+                        {isZh ? '企業 AI 與智慧製造' : 'Enterprise AI and smart manufacturing'}
                     </h2>
                 </div>
                 <a className="editorial-text-link all-work-link" href="/projects/">
-                    {isZh ? '全部案例' : 'All case studies'}
+                    {isZh ? '所有專案' : 'All case studies'}
                     <ArrowUpRight size={16} aria-hidden="true" />
                 </a>
             </div>

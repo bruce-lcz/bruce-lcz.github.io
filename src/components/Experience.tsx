@@ -11,7 +11,7 @@ export const Experience = () => {
                 <div>
                     <p className="editorial-kicker">{isZh ? '職涯經歷' : 'Experience'}</p>
                     <h2 className="home-section-title" id="career-title">
-                        {isZh ? '從智慧製造，到企業 AI。' : 'From smart manufacturing to enterprise AI.'}
+                        {isZh ? '從智慧製造到企業 AI' : 'From manufacturing to enterprise AI'}
                     </h2>
                 </div>
                 <a className="editorial-text-link all-work-link" href="/timeline/">
