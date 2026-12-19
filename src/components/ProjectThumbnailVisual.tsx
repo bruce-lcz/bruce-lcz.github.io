@@ -38,24 +38,24 @@ const configs: Record<VisualType, ThumbnailConfig> = {
         glow: 'bg-sky-300/25',
     },
     'evidence-qa': {
-        eyebrow: 'Evidence-Grounded RAG',
-        signal: 'Source Cited',
+        eyebrow: 'Design Support KB (PoC)',
+        signal: 'Source Slides',
         shell: 'from-[#f8fafc] via-[#fffbeb] to-[#fef3c7]/55',
         dot: 'bg-amber-500',
         badge: 'border-amber-200/90 bg-white/95 text-amber-800',
         glow: 'bg-amber-300/25',
     },
     'genai-enablement': {
-        eyebrow: 'Enablement & Perf',
-        signal: 'KV Cache & Guides',
+        eyebrow: 'OpenCode & Advisory',
+        signal: 'Malaysia Pilot',
         shell: 'from-[#f8fafc] via-[#f5f3ff] to-[#eef2ff]',
         dot: 'bg-violet-500',
         badge: 'border-violet-200/80 bg-white/95 text-violet-700',
         glow: 'bg-violet-300/25',
     },
     'asc-merge-c-generator': {
-        eyebrow: 'File-to-Code Tool',
-        signal: 'Open WebUI Tool',
+        eyebrow: 'File-to-Code Skill',
+        signal: 'One-Week Build',
         shell: 'from-[#f8fafc] via-[#f0f9ff] to-[#eff6ff]',
         dot: 'bg-primary',
         badge: 'border-blue-200/80 bg-white/95 text-primary',
@@ -71,7 +71,7 @@ const configs: Record<VisualType, ThumbnailConfig> = {
     },
     'legal-comparison': {
         eyebrow: 'Contract Comparison',
-        signal: '3 Clauses Flagged',
+        signal: 'Clause Comparison',
         shell: 'from-[#f8fafc] via-[#fff1f2]/75 to-[#ffe4e6]/45',
         dot: 'bg-rose-500',
         badge: 'border-rose-200/80 bg-white/95 text-rose-700',
@@ -79,7 +79,7 @@ const configs: Record<VisualType, ThumbnailConfig> = {
     },
     'patent-translation': {
         eyebrow: 'Patent Translation',
-        signal: 'Term Memory + DOCX',
+        signal: 'SC/TC/EN Glossary',
         shell: 'from-[#f8fafc] via-[#fffbeb]/80 to-[#eff6ff]',
         dot: 'bg-amber-500',
         badge: 'border-amber-200/90 bg-white/95 text-amber-800',
@@ -94,8 +94,8 @@ const configs: Record<VisualType, ThumbnailConfig> = {
         glow: 'bg-violet-300/25',
     },
     'manufacturing-assistant': {
-        eyebrow: 'Decision Assistant',
-        signal: 'LangGraph + KG',
+        eyebrow: 'Data Lake Assistant',
+        signal: 'Natural Language Search',
         shell: 'from-[#f8fafc] via-[#ecfeff]/70 to-[#eef4ff]',
         dot: 'bg-cyan-600',
         badge: 'border-cyan-200/80 bg-white/95 text-cyan-800',
@@ -127,7 +127,7 @@ const configs: Record<VisualType, ThumbnailConfig> = {
     },
     'address-normalization': {
         eyebrow: 'Address Normalization',
-        signal: 'TGIS Best Paper',
+        signal: 'TGIS Best Student Paper Award',
         shell: 'from-[#f8fafc] via-[#f0fdfa]/85 to-[#eff6ff]',
         dot: 'bg-teal-500',
         badge: 'border-teal-200/80 bg-white/95 text-teal-700',
@@ -315,8 +315,8 @@ const LLMTelemetryVisual = () => (
             </div>
 
             <div className="flex items-center justify-between border-t border-slate-100 pt-1.5 text-[0.5rem] text-slate-500 sm:text-[0.58rem]">
-                <span>Advisory Lock</span>
-                <span className="font-mono font-semibold text-sky-700">0.82s avg TTFT</span>
+                <span>Gateway Logs</span>
+                <span className="font-mono font-semibold text-sky-700">Peak / Off-Peak Quota</span>
             </div>
         </div>
 
@@ -335,16 +335,16 @@ const LLMTelemetryVisual = () => (
 
             <div className="space-y-1 border-t border-sky-100 pt-1.5 text-[0.5rem] text-slate-600 sm:pt-2 sm:text-[0.58rem]">
                 <div className="flex justify-between">
-                    <span>Persisted Tokens</span>
-                    <span className="font-mono font-semibold text-slate-900">92%</span>
+                    <span>Equivalent API Cost</span>
+                    <span className="font-mono font-semibold text-slate-900">Tracked</span>
                 </div>
                 <div className="flex justify-between">
-                    <span>Estimated Tokens</span>
-                    <span className="font-mono font-medium text-slate-500">8%</span>
+                    <span>Queue Load</span>
+                    <span className="font-mono font-medium text-slate-500">Bottlenecks</span>
                 </div>
                 <div className="flex justify-between font-medium text-sky-700">
-                    <span>Weekly PDF</span>
-                    <span>Automated</span>
+                    <span>Manager Email</span>
+                    <span>Scheduled</span>
                 </div>
             </div>
         </div>
@@ -355,7 +355,7 @@ const EvidenceQAVisual = () => (
     <div className="grid h-full grid-cols-[0.94fr_1.06fr] gap-2 sm:gap-3">
         <div className={cardClass}>
             <div className="flex items-center justify-between gap-1 text-[0.52rem] sm:text-[0.6rem]">
-                <span className="truncate font-mono font-semibold text-slate-700">Troubleshoot_Flow.pptx</span>
+                <span className="truncate font-mono font-semibold text-slate-700">Design Support PPTX</span>
                 <span className={`${miniPillClass} border-amber-200 bg-amber-50 text-amber-800`}>
                     Slide 14
                 </span>
@@ -363,38 +363,38 @@ const EvidenceQAVisual = () => (
 
             <div className="my-1.5 rounded-xl border border-dashed border-amber-300 bg-amber-50/60 p-2 text-center">
                 <div className="text-[0.52rem] font-semibold text-amber-900 sm:text-[0.6rem]">
-                    VLM + Native Text Baseline
+                    VLM + Topic Context
                 </div>
                 <div className="mt-1 space-y-0.5 text-[0.48rem] text-slate-600 sm:text-[0.56rem]">
-                    <div>[Flowchart] Step 3: Check VDDIO</div>
-                    <div className="font-mono font-semibold text-amber-800">Rule: VDDIO &lt; 1.6V → Fault E-04</div>
+                    <div>[Screenshot] Setup issue resolved</div>
+                    <div className="font-mono font-semibold text-amber-800">Linked across topic slides</div>
                 </div>
             </div>
 
             <div className="flex items-center justify-between text-[0.5rem] text-slate-500 sm:text-[0.58rem]">
-                <span>Streamlit Review</span>
-                <span className="font-semibold text-emerald-700">Approved ✓</span>
+                <span>Human Review</span>
+                <span className="font-semibold text-emerald-700">PoC RAG ✓</span>
             </div>
         </div>
 
         <div className="flex min-h-0 min-w-0 flex-col justify-between rounded-xl border border-amber-200/80 bg-gradient-to-b from-white to-amber-50/60 p-2.5 shadow-[0_8px_24px_rgba(15,23,42,0.04)] sm:rounded-2xl sm:p-3 xl:p-3.5">
             <div className="flex items-center justify-between gap-1">
                 <span className="text-[0.52rem] font-semibold uppercase tracking-[0.12em] text-amber-800 sm:text-[0.6rem]">
-                    Evidenced Claim
+                    Issue Entry
                 </span>
                 <span className={`${miniPillClass} border-emerald-200 bg-emerald-50 text-emerald-700`}>
-                    98% Grounded
+                    PoC RAG
                 </span>
             </div>
 
             <div className="my-auto rounded-xl border border-amber-200/70 bg-white p-2 text-[0.52rem] leading-relaxed text-slate-700 sm:text-[0.58rem]">
-                &ldquo;When VDDIO drops below 1.6V during calibration, reg 0x0A triggers fault E-04.&rdquo;
+                &ldquo;Categorized from weekly reports so engineers can search past issues in natural language.&rdquo;
             </div>
 
             <div className="flex items-center justify-between gap-1 border-t border-amber-100 pt-1.5 text-[0.5rem] sm:pt-2 sm:text-[0.56rem]">
-                <span className="truncate font-medium text-amber-800">Cite: Slide 14, Sec 2</span>
+                <span className="truncate font-medium text-amber-800">Source Slides</span>
                 <span className="shrink-0 rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-slate-700">
-                    Chroma SHA-256
+                    Chroma DB
                 </span>
             </div>
         </div>
@@ -405,17 +405,17 @@ const GenAIEnablementVisual = () => (
     <div className="grid h-full grid-cols-[1.08fr_0.92fr] gap-2 sm:gap-3">
         <div className={cardClass}>
             <div className="flex items-center justify-between gap-1 text-[0.52rem] font-semibold text-slate-700 sm:text-[0.62rem]">
-                <span className="truncate">Prefix Cache Structure</span>
+                <span className="truncate">Air-Gap OpenCode Bundle</span>
                 <span className={`${miniPillClass} border-violet-200 bg-violet-50 text-violet-700`}>
-                    KV Reuse
+                    Policy Locked
                 </span>
             </div>
 
             <div className="my-1.5 space-y-1.5">
                 <div className="rounded-xl border border-emerald-200 bg-emerald-50/75 p-2">
                     <div className="flex items-center justify-between gap-1 text-[0.5rem] sm:text-[0.58rem]">
-                        <span className="truncate font-semibold text-emerald-900">System + Tools + Docs</span>
-                        <span className="shrink-0 font-mono font-semibold text-emerald-700">Cached Prefix</span>
+                        <span className="truncate font-semibold text-emerald-900">Internal LLM + Skills</span>
+                        <span className="shrink-0 font-mono font-semibold text-emerald-700">Pre-Wired</span>
                     </div>
                     <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-emerald-100">
                         <div className="h-full w-[78%] rounded-full bg-emerald-500" />
@@ -423,42 +423,42 @@ const GenAIEnablementVisual = () => (
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-slate-50 px-2 py-1.5">
                     <div className="flex items-center justify-between gap-1 text-[0.5rem] sm:text-[0.58rem]">
-                        <span className="truncate text-slate-700">Dynamic Task Tail</span>
-                        <span className="shrink-0 font-mono font-medium text-violet-700">TTFT Verified</span>
+                        <span className="truncate text-slate-700">CLI Usage &amp; Queue Check</span>
+                        <span className="shrink-0 font-mono font-medium text-violet-700">Self-Service</span>
                     </div>
                 </div>
             </div>
 
             <div className="flex items-center justify-between gap-1 border-t border-slate-100 pt-1.5 text-[0.48rem] text-slate-500 sm:text-[0.56rem]">
-                <span className="truncate">Context Compression</span>
-                <span className="shrink-0 font-mono font-medium text-violet-700">Prefill / Decode</span>
+                <span className="truncate">AGENTS.md &amp; /compact</span>
+                <span className="shrink-0 font-mono font-medium text-violet-700">Malaysia Pilot</span>
             </div>
         </div>
 
         <div className="flex min-h-0 min-w-0 flex-col justify-between rounded-xl border border-violet-200/80 bg-gradient-to-b from-white to-violet-50/60 p-2.5 shadow-[0_8px_24px_rgba(15,23,42,0.04)] sm:rounded-2xl sm:p-3 xl:p-3.5">
             <div>
                 <div className="text-[0.5rem] font-semibold uppercase tracking-[0.12em] text-violet-700 sm:text-[0.58rem]">
-                    Developer Enablement
+                    Internal LLM Advisory
                 </div>
                 <div className="mt-0.5 truncate text-[0.68rem] font-semibold text-slate-900 sm:text-xs xl:text-sm">
-                    OpenCode &amp; LLM Guides
+                    OpenCode &amp; Skills Rollout
                 </div>
                 <div className="mt-1 inline-block rounded-full border border-violet-200 bg-white px-2 py-0.5 text-[0.48rem] font-semibold text-violet-700 sm:text-[0.56rem]">
-                    Company-Wide Rollout
+                    HQ &amp; Malaysia Pilot
                 </div>
             </div>
 
             <div className="space-y-1 border-t border-violet-100 pt-1.5 text-[0.5rem] text-slate-600 sm:pt-2 sm:text-[0.58rem]">
                 <div className="flex justify-between gap-1">
+                    <span className="truncate">Advisory Time</span>
+                    <span className="shrink-0 font-mono font-semibold text-violet-700">30–40%</span>
+                </div>
+                <div className="flex justify-between gap-1">
                     <span className="truncate">1-on-1 Consultations</span>
-                    <span className="shrink-0 font-mono font-semibold text-violet-700">20+ Staff</span>
+                    <span className="shrink-0 font-mono font-semibold text-emerald-700">20+ people</span>
                 </div>
                 <div className="flex justify-between gap-1">
-                    <span className="truncate">Context Compression</span>
-                    <span className="shrink-0 font-mono font-semibold text-emerald-700">Playbooks</span>
-                </div>
-                <div className="flex justify-between gap-1">
-                    <span className="truncate">Bilingual Portal</span>
+                    <span className="truncate">FAQs &amp; Guides</span>
                     <span className="shrink-0 font-mono font-semibold text-slate-800">ZH / EN</span>
                 </div>
             </div>
@@ -514,7 +514,7 @@ const AscVisual = () => (
             </div>
 
             <div className="my-1.5 space-y-0.5 rounded-xl border border-slate-200 bg-slate-50 p-2 font-mono text-[0.48rem] leading-snug text-slate-700 sm:text-[0.56rem]">
-                <div className="truncate text-emerald-700">{'// RD 註解保留 · Merged'}</div>
+                <div className="truncate text-emerald-700">{'// Comments preserved'}</div>
                 <div className="truncate">
                     {'{ 0x1A, 0x04 }, '}
                     <span className="text-slate-400">{'// Gain'}</span>

@@ -4,7 +4,7 @@ import { USES } from '../data/uses';
 ---
 
 <BaseLayout
-  title="Use — Bruce Cheng | Tech Stack"
+  title="Tools — Bruce Cheng | Tech Stack"
   description="Tools, frameworks, and technologies I use to build AI applications."
 >
   <div class="mx-auto max-w-7xl px-6 py-12 md:py-20">
@@ -15,7 +15,7 @@ import { USES } from '../data/uses';
         What I Use
       </h1>
       <p class="mt-5 text-lg leading-8 text-gray-600" id="uses-subtitle">
-        A living list of the tools, frameworks, and technologies I rely on to build AI applications and workflows.
+        The tools and techniques I use to build AI applications, run platforms and deploy models.
       </p>
     </div>
 
@@ -38,7 +38,8 @@ import { USES } from '../data/uses';
             {category.tools.map((tool) => (
               <div class="group flex flex-col rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition-all hover:border-primary/30 hover:shadow-md">
                 <h3 class="text-base font-medium text-gray-900 group-hover:text-primary transition-colors">
-                  {tool.name}
+                  <span class="uses-cat-title-en">{tool.name}</span>
+                  <span class="uses-cat-title-zh hidden">{tool.nameZh}</span>
                 </h3>
                 <p class="mt-2 text-sm text-gray-500 leading-relaxed">
                   <span class="uses-tool-desc-en">{tool.descriptionEn}</span>
@@ -65,8 +66,8 @@ import { USES } from '../data/uses';
     if (kicker) kicker.textContent = isZh ? '技術與工具' : 'Tech Stack';
     if (title) title.textContent = isZh ? '我使用的工具' : 'What I Use';
     if (subtitle) subtitle.textContent = isZh
-      ? '我用來建構 AI 應用與工作流程的工具、框架與技術清單。'
-      : 'A living list of the tools, frameworks, and technologies I rely on to build AI applications and workflows.';
+      ? '我在開發 AI 應用、維運平台和部署模型時常用的工具與方法。'
+      : 'The tools and techniques I use to build AI applications, run platforms and deploy models.';
 
     // Category titles and descriptions
     document.querySelectorAll('.uses-cat-title-en').forEach(el => el.classList.toggle('hidden', isZh));

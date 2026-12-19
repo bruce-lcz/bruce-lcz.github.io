@@ -1,3 +1,4 @@
+import { USES } from './uses';
 import { Config } from './types';
 import { PERSONAL_INFO, SOCIAL_LINKS, COMPANIES } from './common';
 import { UNIFIED_PROJECTS } from './projects';
@@ -5,11 +6,11 @@ import { UNIFIED_PROJECTS } from './projects';
 export const configEn: Config = {
     identity: {
         name: PERSONAL_INFO.name,
-        role: 'AI Application Engineer | Enterprise AI Architecture & LLM Systems',
-        tagline: 'Building secure, production-ready AI workflows and internal products for legal, engineering, manufacturing, and knowledge work.',
+        role: 'AI Application Engineer · Enterprise AI & Deployment',
+        tagline: 'I build AI tools for R&D, legal and manufacturing teams.',
         about: [
-            'I select on-prem models, OCR, ASR, RAG, agents, and APIs only when they solve the actual workflow problem under real security and operating constraints.',
-            'My work spans enterprise AI architecture, workflow orchestration, backend integration, validation, and internal productization — with a focus on delivering workflows teams can trust and use repeatedly.',
+            'At PixArt, I built and now run our internal LLM platform. I develop tools for datasheet review, contract comparison and attendance queries.',
+            'Previously at AUO, I developed a preventive maintenance model and deployed a yield optimization model across factories.',
         ],
         email: PERSONAL_INFO.email,
         avatar: PERSONAL_INFO.avatar,
@@ -25,7 +26,7 @@ export const configEn: Config = {
             type: 'current',
             version: 'v3.0',
             releaseTag: 'Latest',
-            releaseSummary: 'Expanded into IC design applications — turning LLMs into everyday internal products across Legal, R&D, and engineering.',
+            releaseSummary: 'I built PixArt’s first internal LLM platform and developed applications with engineering, legal, Design Support and management teams.',
             company: 'PixArt Imaging Inc.',
             companyMeta: {
                 ...COMPANIES.pixart,
@@ -34,49 +35,48 @@ export const configEn: Config = {
             },
             role: 'Information Engineer (Generative AI / LLM Projects)',
             period: 'Aug 2025 - Present',
-            description: 'I independently architect, develop, and deliver internal GenAI and LLM systems end-to-end — partnering directly with R&D, Legal, HR, and engineering teams to assess existing workflows, evaluate technical feasibility, and ship reliable tools.',
-            techStack: ['Python', 'FastAPI', 'vLLM', 'LLMOps', 'Prompt Engineering'],
+            description: 'I manage on-premises inference, the API gateway and usage quotas. I also support OpenCode users at headquarters and the pilot in Malaysia.',
+            techStack: ['Python', 'FastAPI', 'vLLM', 'OpenCode & MCP', 'NL2SQL', 'Docker'],
             achievements: [
-                'Independently architect, develop, and deliver internal GenAI / LLM systems end-to-end, partnering with R&D, Legal, HR, and engineering teams to assess existing workflows and evaluate technical feasibility.',
-                'Designed a shared internal GenAI workspace and LLM Gateway (vLLM, OpenAI-compatible APIs, model routing, API key governance, LLMOps telemetry) for coding, document review, and technical analysis.',
-                'Delivered secure internal analytics and document systems spanning natural-language SQL (NL2SQL) restricted to read-only manager-scoped access with audit logs, multimodal IC datasheet review, and page-cited ChromaDB RAG.',
-                'Productionized sensitive legal and patent workflows using OCR, local LLMs, Prompt Engineering (clause/paragraph extraction, staged proofreading, terminology rules), and validation checks — helping R&D and legal/admin teams offload repetitive manual proofreading to focus on core work.',
-                'Automated engineering and meeting workflows with reusable Python tools, including robust file-processing pipelines, ASR, speaker-aware segmentation, and structured summarization.',
-                'Proactively drove enterprise GenAI enablement, knowledge transfer, and LLM inference optimization — turning usage telemetry and 20+ 1-on-1 consultations into company-announced Prompt Engineering, OpenCode, context-compression, and prefix-caching (KV cache / TTFT) guides.',
+                'Helped size the hardware, deployed models on site and built a web chat interface. Used vLLM priority scheduling to manage peak demand.',
+                'Added usage reporting to the API gateway, estimated equivalent external API costs and set separate quotas for peak and off-peak hours.',
+                'Spent 30–40% of my time advising teams and worked individually with 20+ colleagues. Supplied a portable OpenCode package, bilingual guides and CLI tools for the Malaysia pilot.',
+                'Built contract comparison and patent translation tools for legal staff, an attendance dashboard for managers and datasheet checks for engineers.',
+                'Prototyped a searchable weekly report archive with a VLM and RAG. Paused a separate transcription trial when the model repeatedly missed technical terms in bilingual meetings.',
             ],
             changelog: [
                 {
                     tag: 'new',
-                    text: 'Designed a shared internal GenAI workspace and LLM Gateway (vLLM, OpenAI-compatible APIs, model routing, API key governance, LLMOps telemetry) for coding, document review, and technical analysis.',
+                    text: 'Helped size the hardware, deployed models on site and built a web chat interface. Used vLLM priority scheduling to manage peak demand.',
                 },
                 {
                     tag: 'new',
-                    text: 'Delivered secure internal analytics and document systems spanning natural-language SQL (NL2SQL) restricted to read-only manager-scoped access with audit logs, multimodal IC datasheet review, and page-cited ChromaDB RAG.',
+                    text: 'Added usage reporting to the API gateway, estimated equivalent external API costs and set separate quotas for peak and off-peak hours.',
+                },
+                {
+                    tag: 'impact',
+                    text: 'Spent 30–40% of my time advising teams and worked individually with 20+ colleagues. Supplied a portable OpenCode package, bilingual guides and CLI tools for the Malaysia pilot.',
+                },
+                {
+                    tag: 'impact',
+                    text: 'Built contract comparison and patent translation tools for legal staff, an attendance dashboard for managers and datasheet checks for engineers.',
                 },
                 {
                     tag: 'improved',
-                    text: 'Productionized sensitive legal and patent workflows using OCR, local LLMs, Prompt Engineering (clause/paragraph extraction, staged proofreading, terminology rules), and validation checks — helping R&D and legal/admin teams offload manual proofreading to focus on core work.',
-                },
-                {
-                    tag: 'impact',
-                    text: 'Automated engineering and meeting workflows with reusable Python tools, including robust file-processing pipelines, ASR, speaker-aware segmentation, and structured summarization.',
-                },
-                {
-                    tag: 'impact',
-                    text: 'Independently drove enterprise GenAI enablement, knowledge transfer, and LLM optimization — turning telemetry and 20+ 1-on-1 consultations into company-announced Prompt Engineering, OpenCode, context-compression, and KV-cache / TTFT guides.',
+                    text: 'Prototyped a searchable weekly report archive with a VLM and RAG. Paused a separate transcription trial when the model repeatedly missed technical terms in bilingual meetings.',
                 },
             ],
             relatedProjectIds: [
                 'pixart-genai-hub',
+                'genai-enablement',
+                'llm-usage-dashboard',
                 'workforce-insight-platform',
                 'ds-grammar-chk',
-                'llm-usage-dashboard',
-                'issue-kb',
-                'genai-enablement',
-                'legal-contract-comparison',
                 'patent-translation-service',
-                'auto-minutes-system',
+                'legal-contract-comparison',
                 'asc-merge-c-generator',
+                'issue-kb',
+                'auto-minutes-system',
             ],
         },
         {
@@ -84,54 +84,49 @@ export const configEn: Config = {
             type: 'past',
             version: 'v2.0',
             releaseTag: 'LTS',
-            releaseSummary: 'Moved from academic research to the factory floor — turning AI models from lab benchmarks into daily tools that improve yield and save hours.',
+            releaseSummary: 'I developed a maintenance forecasting model, rolled out a yield model across factories and mentored interns building a data assistant.',
             company: 'AUO Corporation - Advanced Manufacturing Center',
             companyMeta: {
                 ...COMPANIES.auo,
-                description: 'A global display and smart manufacturing company with complex operational workflows.',
+                description: 'A global company specializing in display technology and smart manufacturing.',
                 industry: 'Manufacturing / Display Technology',
             },
             role: 'AI Engineer / Project Leader',
             period: 'Aug 2021 - Aug 2025',
-            description: 'Served as Project Leader during the final two years (2023–2025), leading engineers and interns to build and deploy manufacturing-facing AI systems from requirement scoping and feasibility analysis to production workflows.',
-            techStack: ['Python', 'Azure OpenAI', 'LangGraph', 'PyTorch', 'SQL', 'Databricks', 'FastAPI'],
+            description: 'As project leader from 2023 to 2025, I led engineers and interns through requirements analysis, data preparation, model validation and deployment.',
+            techStack: ['Python', 'Azure OpenAI (GPT-4)', 'PyTorch', 'SQL / Data Lake', 'RAG', 'FastAPI'],
             achievements: [
-                'Served as Project Leader (2023–2025), mentoring engineers and interns to deliver cross-factory AI projects from requirement scoping and technical feasibility assessment to production deployment.',
-                'Improved yield by 1.43%, reduced defects by 12.62%, and saved approximately 300 man-hours monthly through cross-factory Golden Path optimization and LIME explainable recommendations.',
-                'Evolved an Azure OpenAI–powered manufacturing assistant from RAG retrieval into a LangGraph tool-using agent workflow with SQL/API tools and process-knowledge reasoning.',
-                'Reduced defect-prediction RMSE by 20% and saved approximately 90 man-hours monthly through a PyTorch LSTM preventive-maintenance workflow with a custom trend-consistency loss function.',
-                'Recognized as Smart Manufacturing Level 3 Elite Talent; preventive-maintenance outcomes were approved for an internal defensive patent.',
+                'As AUO’s technical contact for a university partnership, I independently built an LSTM model that reduced defect prediction RMSE by 20% and saved about 90 hours a month.',
+                'Joined an existing yield project to adapt data pipelines and validation for new sites. Across the target processes, the project raised yield by 1.43%, reduced defects by 12.62% and saved about 300 hours per month.',
+                'Led interns in building a GPT-4 assistant that helps engineers discover available factory data and metrics in plain language.',
+                'Received AUO’s Smart Manufacturing Level 3 Elite Talent recognition. AUO approved the maintenance forecasting work as an internal defensive patent.',
             ],
             changelog: [
                 {
                     tag: 'new',
-                    text: 'Served as Project Leader (2023–2025), mentoring engineers and interns to deliver cross-factory AI projects from requirement scoping and feasibility assessment to production rollout.',
+                    text: 'As AUO’s technical contact for a university partnership, I independently built an LSTM model that reduced defect prediction RMSE by 20% and saved about 90 hours a month.',
                 },
                 {
                     tag: 'impact',
-                    text: 'Improved yield by 1.43%, reduced defects by 12.62%, and saved approximately 300 man-hours monthly through cross-factory Golden Path optimization and LIME explainable recommendations.',
-                },
-                {
-                    tag: 'improved',
-                    text: 'Evolved an Azure OpenAI–powered manufacturing assistant from RAG retrieval into a LangGraph tool-using agent workflow with SQL/API tools and process-knowledge reasoning.',
-                },
-                {
-                    tag: 'improved',
-                    text: 'Reduced defect-prediction RMSE by 20% and saved approximately 90 man-hours monthly through a PyTorch LSTM preventive-maintenance workflow with a custom trend-consistency loss function.',
+                    text: 'Joined an existing yield project to adapt data pipelines and validation for new sites. Across the target processes, the project raised yield by 1.43%, reduced defects by 12.62% and saved about 300 hours per month.',
                 },
                 {
                     tag: 'new',
-                    text: 'Recognized as Smart Manufacturing Level 3 Elite Talent; preventive-maintenance outcomes were approved for an internal defensive patent.',
+                    text: 'Led interns in building a GPT-4 assistant that helps engineers discover available factory data and metrics in plain language.',
+                },
+                {
+                    tag: 'impact',
+                    text: 'Received AUO’s Smart Manufacturing Level 3 Elite Talent recognition. AUO approved the maintenance forecasting work as an internal defensive patent.',
                 },
             ],
-            relatedProjectIds: ['auo-assistant', 'auo-yield', 'auo-pm'],
+            relatedProjectIds: ['auo-pm', 'auo-yield', 'auo-assistant'],
         },
         {
             id: 'academia-sinica',
             type: 'past',
             version: 'v1.0',
             releaseTag: 'Initial Release',
-            releaseSummary: 'Initial public release — first encounter with messy real-world address datasets, building the foundation for data cleaning and web verification.',
+            releaseSummary: 'At the GIS Center, I standardized Taiwanese addresses and set up a sampling process to check the results.',
             company: 'Academia Sinica - GIS Center',
             companyMeta: {
                 ...COMPANIES.sinica,
@@ -140,16 +135,16 @@ export const configEn: Config = {
             },
             role: 'Research Intern',
             period: 'Feb 2019 - Jul 2019',
-            description: 'Worked on data normalization and web-based verification workflows for messy address datasets.',
-            techStack: ['Python', 'Django', 'PostgreSQL', 'Data Quality'],
+            description: 'I wrote address parsing rules and built a web interface for researchers to review samples.',
+            techStack: ['Python', 'Django', 'PostgreSQL', 'Data Cleaning'],
             achievements: [
-                'Built an address normalization workflow and supporting data structures for heterogeneous datasets.',
+                'Parsed addresses with Python, checked them against PostgreSQL reference data and built a Django review interface.',
                 'Won the Best Student Paper Award at TGIS 2019.',
             ],
             changelog: [
                 {
                     tag: 'new',
-                    text: 'Built an address normalization workflow and supporting data structures for heterogeneous datasets.',
+                    text: 'Parsed addresses with Python, checked them against PostgreSQL reference data and built a Django review interface.',
                 },
                 {
                     tag: 'impact',
@@ -212,59 +207,9 @@ export const configEn: Config = {
             organization: 'Taiwan Geographic Information Society Conference (TGIS)',
         },
     ],
-    skills: [
-        {
-            category: 'Generative AI & LLM Systems',
-            description: 'Build practical, verifiable GenAI workflows around OpenAI/vLLM APIs, retrieval, vector stores, tools, and multimodal inputs.',
-            items: [
-                'OpenAI / Azure OpenAI & OpenAI-compatible APIs',
-                'On-Prem LLM Serving (vLLM)',
-                'Prompt & Context Engineering',
-                'RAG',
-                'Vector Databases (ChromaDB)',
-                'Agent Workflows (LangGraph, MCP)',
-                'Multimodal / VLM',
-                'OCR / ASR',
-                'Output Validation Design',
-            ],
-        },
-        {
-            category: 'AI Architecture, LLMOps & Security',
-            description: 'Design secure, reliable enterprise AI systems from feasibility assessment and project leadership to LLMOps governance.',
-            items: [
-                'Enterprise AI Architecture',
-                'LLMOps / MLOps Deployment',
-                'AI Security & Data Privacy (Offline Deployment, Access Control, Audit Logging)',
-                'Feasibility & Adoption Strategy',
-                'Technical Project Leadership',
-                'Technical Enablement & Knowledge Transfer',
-            ],
-        },
-        {
-            category: 'Backend & Data Engineering',
-            description: 'Implement dependable services and data pipelines that make AI workflows usable in production, paired with AI-assisted Web UI delivery.',
-            items: [
-                'Python',
-                'FastAPI',
-                'REST APIs',
-                'SQL',
-                'PostgreSQL',
-                'Docker',
-                'ETL / Data Pipelines',
-                'Databricks',
-                'AI-Assisted Web UI Delivery (React / TypeScript)',
-            ],
-        },
-        {
-            category: 'Model Optimization & Applied ML',
-            description: 'Optimize LLM inference latency and apply custom-objective modeling to operational and manufacturing problems.',
-            items: [
-                'LLM Inference Optimization (KV Cache / Prefix Caching / TTFT)',
-                'PyTorch',
-                'Custom Loss Optimization',
-                'Time-Series Forecasting (LSTM)',
-                'Explainable AI (LIME)',
-            ],
-        },
-    ],
+    skills: USES.map((group) => ({
+        category: group.titleEn,
+        description: group.descriptionEn,
+        items: group.tools.map((tool) => tool.name),
+    })),
 };

@@ -12,8 +12,8 @@ const companyFilterLabels: Record<string, { en: string; zh: string }> = {
 ---
 
 <BaseLayout
-  title="Projects — Bruce Cheng | Enterprise AI Applications & LLM Systems"
-  description="Case studies of enterprise AI applications, LLM systems, and workflows I have designed and built."
+  title="Projects — Bruce Cheng | AI Application Engineer"
+  description="Explore Bruce Cheng’s work on internal LLM platforms, document review and predictive maintenance."
 >
   <div class="mx-auto max-w-[90rem] px-4 py-10 sm:px-6 sm:py-12 md:py-20">
     <!-- Header -->
@@ -23,7 +23,7 @@ const companyFilterLabels: Record<string, { en: string; zh: string }> = {
         Projects
       </h1>
       <p class="mt-5 text-lg leading-8 text-gray-600" id="projects-subtitle">
-        A selection of enterprise AI applications, LLM systems, and workflows I've designed and built.
+        How I built an internal LLM platform, developed tools for legal and engineering teams, and deployed models across factories.
       </p>
     </div>
 
@@ -88,7 +88,7 @@ const companyFilterLabels: Record<string, { en: string; zh: string }> = {
               <span class="proj-title-zh hidden">{project.translations.zh.title}</span>
             </h3>
 
-            <p class="mb-6 flex-1 text-sm leading-relaxed text-gray-600 line-clamp-2">
+            <p class="mb-6 flex-1 text-sm leading-relaxed text-gray-600">
               <span class="proj-desc-en">{project.translations.en.shortDescription}</span>
               <span class="proj-desc-zh hidden">{project.translations.zh.shortDescription}</span>
             </p>
@@ -171,8 +171,8 @@ const companyFilterLabels: Record<string, { en: string; zh: string }> = {
     if (kicker) kicker.textContent = isZh ? '案例研究' : 'Case Studies';
     if (title) title.textContent = isZh ? '專案' : 'Projects';
     if (subtitle) subtitle.textContent = isZh
-      ? '我設計與建構的企業 AI 應用、LLM 系統與實際工作流程。'
-      : 'A selection of enterprise AI applications, LLM systems, and workflows I\'ve designed and built.';
+      ? '從內部 LLM 平台、法務與研發工具，到製造業的跨廠模型部署，這裡記錄了我遇到的問題、做法與成果。'
+      : 'How I built an internal LLM platform, developed tools for legal and engineering teams, and deployed models across factories.';
 
     document.querySelectorAll('.proj-tab-en').forEach(el => el.classList.toggle('hidden', isZh));
     document.querySelectorAll('.proj-tab-zh').forEach(el => el.classList.toggle('hidden', !isZh));

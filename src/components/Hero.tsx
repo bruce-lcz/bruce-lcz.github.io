@@ -20,11 +20,11 @@ export const Hero = () => {
                 <h1 className="profile-name" id="profile-name" translate="no">
                     {identity.name}
                 </h1>
-                <p className="profile-role">{isZh ? 'AI 應用工程師' : 'AI Application Engineer'}</p>
+                <p className="profile-role">
+                    {identity.role}
+                </p>
                 <p className="profile-summary">
-                    {isZh
-                        ? '我在原相把生成式 AI 做成工程與研發團隊能直接使用的內部工具。此前，我在友達帶隊推動跨廠智慧製造。'
-                        : 'I build internal AI tools used by engineering and R&D teams at PixArt. Before that, I led cross-factory smart manufacturing projects at AUO.'}
+                    {identity.about.join(isZh ? '' : ' ')}
                 </p>
 
                 <div className="profile-actions">

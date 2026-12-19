@@ -77,17 +77,17 @@ function getProjectPeriodZh(period: string) {
 ---
 
 <BaseLayout
-  title="Timeline — Bruce Cheng | Journey"
-  description="Bruce Cheng's professional journey across enterprise AI architecture, LLM systems, experience, education, and key projects."
+  title="Timeline — Bruce Cheng | Experience"
+  description="Bruce Cheng’s experience in data engineering, smart manufacturing and enterprise AI."
 >
   <div class="mx-auto max-w-5xl px-5 py-12 sm:px-6 md:py-20">
     <header class="max-w-3xl">
-      <p class="editorial-kicker" id="timeline-kicker">Journey & Changelog</p>
+      <p class="editorial-kicker" id="timeline-kicker">Career and projects</p>
       <h1 class="mt-3 text-4xl font-semibold tracking-tight text-gray-900 md:text-5xl" id="timeline-title">
         Timeline
       </h1>
       <p class="mt-5 text-lg leading-8 text-gray-600" id="timeline-subtitle">
-        A chronological overview of my career, education, and the projects that shaped my enterprise AI practice.
+        My work in data engineering, smart manufacturing and enterprise AI.
       </p>
     </header>
 
@@ -95,13 +95,13 @@ function getProjectPeriodZh(period: string) {
       <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h2 class="mt-2 text-2xl font-semibold tracking-tight text-gray-900" id="career-heading">
-            <span class="tl-en">Career Changelog</span>
-            <span class="tl-zh hidden">職涯歷程</span>
+            <span class="tl-en">Experience</span>
+            <span class="tl-zh hidden">工作經歷</span>
           </h2>
         </div>
         <p class="max-w-md text-sm leading-6 text-gray-500">
-          <span class="tl-en">Major career releases and the internal products shipped along the way.</span>
-          <span class="tl-zh hidden">以版本演進整理各階段的職務重點與實際交付專案。</span>
+          <span class="tl-en">Responsibilities, projects and results from each role.</span>
+          <span class="tl-zh hidden">各階段的職責、代表專案與成果。</span>
         </p>
       </div>
 
@@ -139,8 +139,8 @@ function getProjectPeriodZh(period: string) {
 
               <div class="mt-5 rounded-2xl border border-primary/15 bg-primary-50/50 px-4 py-3.5">
                 <p class="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-primary">
-                  <span class="tl-en">What's New</span>
-                  <span class="tl-zh hidden">版本重點</span>
+                  <span class="tl-en">Role overview</span>
+                  <span class="tl-zh hidden">工作概述</span>
                 </p>
                 <p class="mt-1.5 text-sm leading-6 text-gray-800">
                   <span class="tl-en">{entry.dataEn.releaseSummary}</span>
@@ -156,8 +156,8 @@ function getProjectPeriodZh(period: string) {
               <div class="mt-6">
                 <div class="flex items-center gap-3">
                   <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gray-900">
-                    <span class="tl-en">Release Notes</span>
-                    <span class="tl-zh hidden">更新重點</span>
+                    <span class="tl-en">Highlights</span>
+                    <span class="tl-zh hidden">主要成果</span>
                   </h4>
                   <span class="h-px flex-1 bg-gray-100" aria-hidden="true"></span>
                 </div>
@@ -185,8 +185,8 @@ function getProjectPeriodZh(period: string) {
                 <div class="mt-7">
                   <div class="flex items-center gap-3">
                     <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gray-900">
-                      <span class="tl-en">Ongoing platform</span>
-                      <span class="tl-zh hidden">持續開發的平台</span>
+                      <span class="tl-en">Platforms I maintain</span>
+                      <span class="tl-zh hidden">持續維運的平台</span>
                     </h4>
                     <span class="h-px flex-1 bg-gray-100" aria-hidden="true"></span>
                   </div>
@@ -223,7 +223,7 @@ function getProjectPeriodZh(period: string) {
                   <div class="flex items-center gap-3">
                     <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gray-900">
                       <span class="tl-en">Selected deliveries</span>
-                      <span class="tl-zh hidden">主要交付專案</span>
+                      <span class="tl-zh hidden">代表專案</span>
                     </h4>
                     <span class="h-px flex-1 bg-gray-100" aria-hidden="true"></span>
                   </div>
@@ -375,11 +375,11 @@ function getProjectPeriodZh(period: string) {
     const title = document.getElementById('timeline-title');
     const subtitle = document.getElementById('timeline-subtitle');
 
-    if (kicker) kicker.textContent = isZh ? '旅程與更版紀錄' : 'Journey & Changelog';
-    if (title) title.textContent = isZh ? '職涯時間軸' : 'Timeline';
+    if (kicker) kicker.textContent = isZh ? '職涯與專案歷程' : 'Career and projects';
+    if (title) title.textContent = isZh ? '時間軸' : 'Timeline';
     if (subtitle) subtitle.textContent = isZh
-      ? '以職涯經歷、學歷與主要專案，整理我在企業 AI 領域的工作軌跡。'
-      : 'A chronological overview of my career, education, and the projects that shaped my enterprise AI practice.';
+      ? '從資料處理、智慧製造到企業 AI，回顧各階段的工作與專案。'
+      : 'My work in data engineering, smart manufacturing and enterprise AI.';
 
     document.querySelectorAll('.tl-en').forEach((element) => element.classList.toggle('hidden', isZh));
     document.querySelectorAll('.tl-zh').forEach((element) => element.classList.toggle('hidden', !isZh));
